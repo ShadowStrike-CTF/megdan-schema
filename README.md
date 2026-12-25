@@ -2,7 +2,7 @@
 
 Shared contracts for the Megdan line of CTF tools: schemas, validators and pure helpers that every Megdan tool agrees on, so the tools can't drift apart.
 
-**v0.1.0** · Python ≥ 3.11 · depends only on `pydantic>=2.4` · MIT
+**v0.1.1** · Python ≥ 3.11 · depends only on `pydantic>=2.4` · Proprietary
 
 ## What's in it
 
@@ -56,6 +56,6 @@ CI runs the tests on Python 3.11–3.13 and checks that `schemas/` is up to date
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Proprietary. See [LICENSE](LICENSE).
 
-© 2026 ShadowStrike · *Aut Viam Inveniam Aut Faciam*
+© 2026 ShadowStrike. All rights reserved. *Aut Viam Inveniam Aut Faciam*
