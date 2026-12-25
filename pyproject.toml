@@ -4,10 +4,10 @@ build-backend = "hatchling.build"
 
 [project]
 name = "megdan-schema"
-version = "0.1.0"
+version = "0.1.1"
 description = "Shared contracts for the Megdan CTF tools: schemas, validators and pure helpers."
 readme = "README.md"
-license = "MIT"
+license = {text = "Proprietary"}
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "ShadowStrike" }]
@@ -15,7 +15,7 @@ dependencies = ["pydantic>=2.4"]
 classifiers = [
     "Private :: Do Not Upload",
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
 ]
 
 [project.optional-dependencies]

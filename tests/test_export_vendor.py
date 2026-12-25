@@ -93,5 +93,12 @@ def test_vendor_main_bad_dir(tmp_path):
 
 
 def test_version():
-    assert megdan_schema.__version__ == "0.1.0"
+    assert megdan_schema.__version__ == "0.1.1"
     assert all(hasattr(megdan_schema, name) for name in megdan_schema.__all__)
+
+
+def test_every_module_starts_with_the_licence_line():
+    line = "# © 2026 ShadowStrike. All rights reserved."
+    modules = sorted((ROOT / "src" / "megdan_schema").glob("*.py"))
+    assert len(modules) == 10
+    assert [p.name for p in modules if p.read_text(encoding="utf-8").splitlines()[0] != line] == []
